@@ -6,6 +6,11 @@
 Welcome to the live demonstration of the **Trust Issues** ecosystem. Below are the video walkthroughs showcasing the real-time phishing detection capabilities across both desktop and mobile platforms.
 
 ### 1. Web Dashboard & Chrome Extension Demo
+You can test the Trust Issues ecosystem live right now:
+* **[Access the Web Dashboard Here](https://trustissue.adarshmukherjee.com/)**
+
+---
+
 This demonstration highlights how the Chrome Extension seamlessly injects the "Scan Threat" UI directly into the Gmail DOM, securely authenticates via the REST API, and logs the real-time AI classification to the centralized Web Dashboard.
 
 * 🖥️ **[Watch the Web & Extension Demo](https://drive.google.com/file/d/1MGJr1-r1f71TE37LOlWTtZ6f2Lg-4tK5/view?usp=sharing)**
