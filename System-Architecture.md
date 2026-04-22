@@ -3,9 +3,7 @@
 
 # System Architecture
 
-![Architecture Diagram](images/[Trust_issues_arch.png](https://github.com/AdarshMukherjee21/Trust-Issues/blob/main/images/Trust_issues_arch.png)) 
-*(Note: Upload your architecture diagram to a folder named `images` in this wiki or repository and update this link)*
-
+![Architecture Diagram](https://github.com/AdarshMukherjee21/Trust-Issues/raw/main/images/Trust_issues_arch.png)
 ### Master Architecture Blueprint
 
 **1. Pillar A: Core Machine Learning Engine (The Classifiers)**
