@@ -10,7 +10,7 @@
 * **Cross-Platform Accessibility:** Ensure the tool is accessible on both mobile devices (Android via Flutter) and desktop browsers (Chrome Extension).
 
 ### Scope of the Project
-The project scope encompasses the development of the client-side applications (Flutter and Chrome Extension), the authentication and logging layer (Firebase), the threat intelligence network (Neo4j), and the core ML inference engine. It specifically targets SMS/RCS messages on mobile and Gmail interfaces on the web.
+The project scope encompasses the development of the client-side applications (Flutter and Chrome Extension), the authentication and logging layer (Firebase), the threat intelligence network (Neo4j), and the core ML inference engine. It specifically targets SMS messages on mobile and Gmail interfaces on the web.
 
 ### Applications / Use Cases
 * **Personal Device Security:** Everyday users scanning incoming text messages for banking fraud or delivery scams.
