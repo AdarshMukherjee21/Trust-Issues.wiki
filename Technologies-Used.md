@@ -1,5 +1,5 @@
 
-##[← Back to System Architecture](System-Architecture) | [Next Section →](Methodology)
+## [← Back to System Architecture](System-Architecture) | [Next Section →](Methodology)
 
 # Technologies Used
 
