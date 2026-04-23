@@ -1,5 +1,5 @@
 
-## [[← Back to System Architecture](https://www.google.com/search?q=System-Architecture)](https://www.google.com/search?q=System-Architecture) | [[Next Section →](https://www.google.com/search?q=Methodology)](https://www.google.com/search?q=Methodology)
+##[← Back to System Architecture](System-Architecture) | [Next Section →](Methodology)
 
 # Technologies Used
 
